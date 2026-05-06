@@ -1,0 +1,97 @@
+# =========================
+# Secrets & Environment
+# =========================
+secrets.toml
+*.toml
+.env
+.env.*
+*.key
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+data/raw/
+data/raw/
+venv/
+*.toml
+
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Build / Packaging
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# ML Model Files
+# =========================
+
+
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# =========================
+# CatBoost / XGBoost temp
+# =========================
+catboost_info/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Generated reports/images
+# =========================
+reports/figures/
+
+# =========================
+# Large processed datasets
+# =========================
+data/processed/
+
+# Optional:
+# Ignore raw datasets too
+# Uncomment if datasets are huge
+# data/raw/
+
+# =========================
+# Cache
+# =========================
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Mac/Linux temp files
+# =========================
+*.swp
+*.swo
